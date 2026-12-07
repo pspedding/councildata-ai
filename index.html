@@ -30,6 +30,7 @@
       --c6: #e05c2a;   /* Tableau detailed dashboards */
       --c7: #b45309;   /* Property Market Intelligence */
       --c8: #0e7490;   /* Business Intelligence explorer */
+      --c9: #9f1239;   /* Central Coast macroeconomic analysis */
     }
 
     * { box-sizing: border-box; }
@@ -169,6 +170,7 @@
     .card[data-c="6"] { border-top-color: var(--c6); }
     .card[data-c="7"] { border-top-color: var(--c7); }
     .card[data-c="8"] { border-top-color: var(--c8); }
+    .card[data-c="9"] { border-top-color: var(--c9); }
 
     .card-icon {
       font-size: 2.4rem;
@@ -211,6 +213,7 @@
     .card[data-c="6"] .complexity-dots span.on { background: var(--c6); }
     .card[data-c="7"] .complexity-dots span.on { background: var(--c7); }
     .card[data-c="8"] .complexity-dots span.on { background: var(--c8); }
+    .card[data-c="9"] .complexity-dots span.on { background: var(--c9); }
 
     .card-btn {
       font-size: 0.82rem;
@@ -230,6 +233,7 @@
     .card[data-c="6"] .card-btn { background: var(--c6); }
     .card[data-c="7"] .card-btn { background: var(--c7); }
     .card[data-c="8"] .card-btn { background: var(--c8); }
+    .card[data-c="9"] .card-btn { background: var(--c9); }
 
     /* Disabled state for placeholder links */
     .card.pending {
@@ -278,7 +282,7 @@
       <div class="lga-badge">🏛️ Central Coast Council · NSW · LGA 11650</div>
       <h1>Economic intelligence,<br><span class="accent">one place.</span></h1>
       <p class="lead">
-        Eight tools that turn public data into usable insights — from quick KPI snapshots
+        Nine tools that turn public data into usable insights — from quick KPI snapshots
         to deep-dive interactive dashboards. Ordered simplest to most complex.
       </p>
     </section>
@@ -396,7 +400,7 @@
 
       </div>
 
-      <!-- Row 3: 2 cards -->
+      <!-- Row 3: 3 cards -->
       <div class="grid">
 
         <!-- 7. Property Market Intelligence -->
@@ -432,6 +436,22 @@
               <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span>
             </div>
             <span class="card-btn">Open →</span>
+          </div>
+        </a>
+
+        <!-- 9. Central Coast macroeconomic analysis -->
+        <a class="card" data-c="9" href="https://regionaldata.ai/" target="_blank" rel="noopener noreferrer" aria-label="Central Coast Macroeconomic Analysis (opens in a new tab)">
+          <div class="card-icon">📈</div>
+          <div class="card-title">Central Coast Macroeconomic Analysis</div>
+          <div class="card-sub">
+            Explore Central Coast macroeconomic indicators and trends in an interactive
+            regional dashboard.
+          </div>
+          <div class="card-meta">
+            <div class="complexity-dots" title="Complexity: 4 of 5">
+              <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span>
+            </div>
+            <span class="card-btn">Open ↗</span>
           </div>
         </a>
 
